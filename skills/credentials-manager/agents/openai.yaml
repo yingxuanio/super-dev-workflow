@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发凭据管理"
+  short_description: "从 macOS 钥匙串核对并按需同步 GitHub 环境凭据"
+  default_prompt: "用 $credentials-manager 核对当前仓库需要的 Apple 和 R2 凭据，先列出目标环境和缺失项。"
