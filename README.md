@@ -17,6 +17,7 @@ The plugin contains these skills:
 - `logo-design` explores original logos and app icons from a repository or product brief and compares candidates in context.
 - `macos-auto-update` covers signed in-app updates for directly distributed macOS apps with Sparkle or Tauri, GitHub Actions, and Cloudflare R2.
 - `deploy-with-frp`: choose a hosting target and deploy, update, troubleshoot, or remove services through FRP and 1Panel.
+- `product-promo-video` plans and produces software launch videos with real interface states, timed dialogue, and playback checks.
 
 ## Repository layout
 
@@ -30,6 +31,7 @@ skills/apple-cicd-workflow/
 skills/macos-auto-update/
 skills/credentials-manager/
 skills/logo-design/
+skills/product-promo-video/
 skills/deploy-with-frp/
 ```
 
