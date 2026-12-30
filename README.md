@@ -14,6 +14,7 @@ The plugin contains these skills:
 - `worktree-parallel-dev`: install, operate, and audit worktree isolation, branch guards, baselines, hooks, and per-worktree resources.
 - `apple-cicd-workflow`: configure and audit GitHub Actions build, signing, notarization, and release workflows for Apple apps.
 - `credentials-manager` checks macOS Keychain entries and syncs selected Apple and R2 credentials to GitHub environments.
+- `logo-design` explores original logos and app icons from a repository or product brief and compares candidates in context.
 - `macos-auto-update` covers signed in-app updates for directly distributed macOS apps with Sparkle or Tauri, GitHub Actions, and Cloudflare R2.
 - `deploy-with-frp`: choose a hosting target and deploy, update, troubleshoot, or remove services through FRP and 1Panel.
 
@@ -28,6 +29,7 @@ skills/worktree-parallel-dev/
 skills/apple-cicd-workflow/
 skills/macos-auto-update/
 skills/credentials-manager/
+skills/logo-design/
 skills/deploy-with-frp/
 ```
 

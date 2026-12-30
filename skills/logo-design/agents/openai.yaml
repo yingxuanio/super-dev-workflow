@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo 与应用图标设计"
+  short_description: "从仓库或产品资料理解使用场景，探索、比较并筛选原创标志与应用图标"
+  default_prompt: "用 $logo-design 为当前项目探索 Logo 方向，根据实际使用场景比较候选并推荐。"
